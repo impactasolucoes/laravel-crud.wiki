@@ -6,15 +6,13 @@
  - Laravel-Mix >= 6.0
 
 ## Instalação
- - Após a configuração padrão do laravel, vá a raiz do seu projeto, e execute os seguintes comandos para instalar o laravel-mix.
+ - Após a **configuração padrão do laravel**, vá a raiz do seu projeto, e execute os seguintes comandos para instalar os pacotes necessarios do laravel-mix.
 
  `npm init -y`
 
+ `npm install jquery jquery-ui jquery-validation jquery.checkboxes select2`
+
  `npm install laravel-mix --save-dev`
-
- - Instalar os pacotes necessarios para o laravel-crud.
-
-`npm install jquery jquery-ui jquery-validation jquery.checkboxes select2`
 
  - Cire o arquivo webpack.mix.js
 
