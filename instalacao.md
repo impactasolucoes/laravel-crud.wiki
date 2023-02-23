@@ -34,6 +34,21 @@
  );
 ```
 
+ - Adicionar no arquivo composer.json, da raiz do seu projeto o seguinte codigo.
+
+```
+ "require": {
+        "impactasolucoes/laravel-crud": "dev-main",
+ },
+ "repositories": [
+    {
+        "type": "vcs",
+        "url": "https://github.com/impactasolucoes/laravel-crud.git"
+    }
+ ]
+
+```
+
  - Após isso, rodar os seguintes comandos 
 
 `composer install`
