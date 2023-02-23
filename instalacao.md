@@ -43,3 +43,11 @@
 `npm run dev`
 
 `npx mix`
+
+ - Adicionar no header do seu blade principal o seguinte codigo.
+
+ `<link rel="stylesheet" media="screen" href="/vendor/impactasolucoes/laravel-crud/app.css" />`
+
+ - Adicionar antes da tag de encerramento do body do blade principal o seguinte codigo.
+
+`<script src="/vendor/impactasolucoes/laravel-crud/app.js"></script>`
