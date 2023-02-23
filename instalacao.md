@@ -12,6 +12,10 @@
 
  `npm install laravel-mix --save-dev`
 
+ - Instalar os pacotes necessarios para o laravel-crud.
+
+`npm install jquery jquery-ui jquery-validation jquery.checkboxes select2`
+
  - Cire o arquivo webpack.mix.js
 
  `touch webpack.mix.js`
